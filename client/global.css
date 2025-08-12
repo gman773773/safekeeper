@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * LegalOS Design System
+   * Professional legal practice management color palette
+   * All colors expressed as HSL values for Tailwind compatibility
+   */
+  :root {
+    /* Primary Colors - Professional Legal Blue */
+    --background: 0 0% 98%;
+    --foreground: 220 13% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+
+    --primary: 217 91% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 20% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 0 0% 100%;
+    --ring: 217 91% 35%;
+
+    --radius: 0.5rem;
+
+    /* Success, Warning, Error States */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 13% 18%;
+    --error: 0 84% 60%;
+    --error-foreground: 0 0% 100%;
+
+    /* Sidebar Navigation */
+    --sidebar-background: 220 26% 14%;
+    --sidebar-foreground: 220 9% 92%;
+    --sidebar-primary: 217 91% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 20%;
+    --sidebar-accent-foreground: 220 9% 92%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 217 91% 35%;
+
+    /* Legal-specific accent colors */
+    --legal-gold: 43 96% 56%;
+    --legal-gold-foreground: 220 13% 18%;
+    --legal-navy: 220 26% 14%;
+    --legal-navy-foreground: 220 9% 92%;
+  }
+
+  .dark {
+    --background: 220 26% 8%;
+    --foreground: 220 9% 92%;
+
+    --card: 220 26% 10%;
+    --card-foreground: 220 9% 92%;
+
+    --popover: 220 26% 10%;
+    --popover-foreground: 220 9% 92%;
+
+    --primary: 217 91% 50%;
+    --primary-foreground: 220 26% 8%;
+
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 220 9% 92%;
+
+    --muted: 220 20% 16%;
+    --muted-foreground: 215 16% 65%;
+
+    --accent: 142 76% 40%;
+    --accent-foreground: 220 26% 8%;
+
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 220 9% 92%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 16%;
+    --ring: 217 91% 50%;
+
+    /* Dark mode specific adjustments */
+    --success: 142 76% 40%;
+    --success-foreground: 220 26% 8%;
+    --warning: 43 96% 60%;
+    --warning-foreground: 220 26% 8%;
+    --error: 0 84% 50%;
+    --error-foreground: 220 9% 92%;
+
+    --sidebar-background: 220 26% 6%;
+    --sidebar-foreground: 220 9% 92%;
+    --sidebar-primary: 217 91% 50%;
+    --sidebar-primary-foreground: 220 26% 6%;
+    --sidebar-accent: 220 20% 12%;
+    --sidebar-accent-foreground: 220 9% 92%;
+    --sidebar-border: 220 20% 12%;
+    --sidebar-ring: 217 91% 50%;
+
+    --legal-gold: 43 96% 60%;
+    --legal-gold-foreground: 220 26% 8%;
+    --legal-navy: 220 26% 6%;
+    --legal-navy-foreground: 220 9% 92%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
